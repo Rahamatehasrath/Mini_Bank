@@ -40,6 +40,3 @@ Database: MongoDB (via Mongoose)
 Authentication: JWT, bcrypt
 
 Other Libraries: cors, dotenv
-
-Setup Instructions
-1. Clone the repository
