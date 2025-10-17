@@ -1,70 +1,45 @@
-# Getting Started with Create React App
+Banking App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack banking application built with React.js (frontend), Express.js & Node.js (backend), and MongoDB for database. The app allows customers to register, log in, apply for loans and fixed deposits (FDs), and allows managers to review and approve/reject applications.
 
-## Available Scripts
+Features
+Customer
 
-In the project directory, you can run:
+Register and login.
 
-### `npm start`
+Apply for Loans (Personal, Home, Auto, Education).
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Apply for Fixed Deposits (Regular FD, Senior Citizen FD, Tax Saver FD).
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+View own loan and FD application status.
 
-### `npm test`
+Manager
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Login as a manager.
 
-### `npm run build`
+View all customer applications (loans and FDs).
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Approve or reject applications.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+View customer details.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Security
 
-### `npm run eject`
+JWT-based authentication.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Role-based access: customer and manager.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Tech Stack
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Frontend: React.js, Bootstrap 5
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Backend: Node.js, Express.js
 
-## Learn More
+Database: MongoDB (via Mongoose)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Authentication: JWT, bcrypt
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Other Libraries: cors, dotenv
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Setup Instructions
+1. Clone the repository
